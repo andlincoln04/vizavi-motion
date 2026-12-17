@@ -4,7 +4,7 @@
 
 ## Установка
 
-Нужен [Node.js](https://nodejs.org/). Выполните в терминале (Windows, macOS или Linux):
+Нужны [Node.js](https://nodejs.org/) и [Git](https://git-scm.com/downloads). Если поставили их только что, откройте новый терминал. Затем выполните (Windows, macOS или Linux):
 
 ```
 npx skills add andlincoln04/vizavi-motion --skill vizavi-motion -g -a claude-code --copy
@@ -12,7 +12,7 @@ npx skills add andlincoln04/vizavi-motion --skill vizavi-motion -g -a claude-cod
 
 Затем откройте новую сессию Claude Code и введите `/vizavi-motion`. Если скилл появился в подсказке, он установлен.
 
-### Без Node.js
+### Без Node.js и Git
 
 1. На странице репозитория нажмите **Code → Download ZIP** и распакуйте архив.
 2. Скопируйте папку `skills/vizavi-motion` в папку скиллов:
